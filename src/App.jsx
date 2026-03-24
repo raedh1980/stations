@@ -46,7 +46,7 @@ const stationMapping = {
     "igyzo441": "سوف",
     "IALJAM6": "صويلح الارسال",
     "IALQUW11": "المقابلين",
-    "IAGLOU12": "كفرنجة",
+    "IAJLOU12": "كفرنجة",
 
     
 };
