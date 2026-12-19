@@ -44,7 +44,7 @@ const stationMapping = {
     "jixdw557": "ام الدرج",
     "IBEITY7": "بيت لحم",
     "igyzo441": "سوف",
-    "IALJAM6": "صويلح الارسال",
+    "IUNIVE7": "صويلح الارسال",
     "IALQUW11": "المقابلين",
     "IAJLOU12": "كفرنجة",
 
@@ -325,7 +325,7 @@ function App() {
                 { apiKey: 'fda10643a8fd4a14a10643a8fd9a14a0', stationId: 'IAJLOU2' },
                 { apiKey: '0f7b019630b24c45bb019630b2fc45f4', stationId: 'IAMMAN74' },
                 { apiKey: 'ae1700e39d4841849700e39d481184b2', stationId: 'IAMMAN80' }, 
-                { apiKey: '0ddcdfd0a33d477a9cdfd0a33d877ab9', stationId: 'IALJAM6' },
+                { apiKey: '0f7b019630b24c45bb019630b2fc45f4', stationId: 'IUNIVE7' },
                 { apiKey: '3877d512b3e247c8b7d512b3e287c8e3', stationId: 'IALQUW11' },
                 { apiKey: 'f803b72f3bc5498f83b72f3bc5698f5e', stationId: 'IAJLOU12' },
 
