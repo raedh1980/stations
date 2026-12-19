@@ -44,7 +44,7 @@ const stationMapping = {
     "jixdw557": "ام الدرج",
     "IBEITY7": "بيت لحم",
     "igyzo441": "سوف",
-    "IUNIVE7": "صويلح الارسال",
+    "IUNIVE7": "صويلح",
     "IALQUW11": "المقابلين",
     "IAJLOU12": "كفرنجة",
 
